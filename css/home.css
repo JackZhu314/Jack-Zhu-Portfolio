@@ -44,3 +44,6 @@
 .home-pair { display: flex; gap: calc(56*var(--u)); }
 .home-pair > * { flex: 1 1 0; min-width: 0; }
 .home-more { display: flex; justify-content: center; margin-top: calc(4*var(--u)); }
+
+/* A film moved inside its frame in Figma (the Beli cover): Safari's moving image keeps the same framing as the video */
+.media > .vimg { object-fit: cover; object-position: inherit; width: 100%; height: 100%; }
